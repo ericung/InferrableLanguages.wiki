@@ -6,21 +6,13 @@ The article, [Inferring Lindenmayer Systems](Resources/lindenmayer_systems.pdf),
 
 Let's apply this idea with the monomial decider and picking function from the following article, [Applications for Monomial Deciders](https://github.com/ericung/ApplicationsForMonomialDeciders).
 
-### 1. Applying The Fibonnaci Decider
-
-![Starting With A Theorem Of Infiniteness](https://i.seadn.io/s/raw/files/355f7480e3c00dca91baa5e6396a3c1e.jpg?auto=format&dpr=1&w=1000)
+### 1. Applying The Fibonnaci Decider\
 
 ### 2. Fibonacci DOL Decider Left Hand Side
 
-![Mapping Out Worlds](https://i.seadn.io/s/raw/files/d7aa0fb86ec30bdf2e6cd21f9ff99684.jpg?auto=format&dpr=1&w=1000)
-
 ### 3. Fibonacci DOL Decider Right Hand Side
 
-![Euler's Constant](https://i.seadn.io/s/raw/files/89d733a5810431c70a9ca749ac1ad5ef.jpg?auto=format&dpr=1&w=1000)
-
 ### 4. The Law of Commutativity and Noncommutativity
-
-![Sketching Into Code](https://i.seadn.io/s/raw/files/a41d6f9e8ada79ef18b0ead8acc9a4e7.jpg?auto=format&dpr=1&w=1000)
 
 -----
 
