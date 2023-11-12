@@ -14,6 +14,8 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 4. The Law of Commutativity and Noncommutativity
 
+1 is still equal to 1
+
 -----
 
 ## References
