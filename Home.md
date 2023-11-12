@@ -16,12 +16,3 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 1 is still equal to 1
 
------
-
-## References
-
-Ung, E. (2023). [A Language of Polynomials](https://github.com/ericung/languageofpolynomials) (Version 1.0.0). https://github.com/ericung/languageofpolynomials
-
-Hamming, R. W. (1986). *Numerical methods for scientists and engineers.* Courier Corporation.
-
-Ung, E. (2023). [Inferring Lindenmayer Systems](https://github.com/ericung/InferrenceSystems/blob/master/Resources/lindenmayer_systems.pdf). 1(1), 1–6. https://github.com/ericung/InferrenceSystems/blob/master/Resources/lindenmayer_systems.pdf
