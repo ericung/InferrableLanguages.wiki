@@ -16,3 +16,4 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 1 is still equal to 1
 
+The world of strings and representations of them is left unexplored.
