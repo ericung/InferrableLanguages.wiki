@@ -17,3 +17,17 @@ Let's apply this idea with the monomial decider and picking function from the fo
 1 is still equal to 1
 
 The world of strings and representations of them is left unexplored.
+
+### 5. Definition Of Support
+
+We start with the definition of support in order to solve the problem found in the book, "Noncommutative Rational Series With Applications", defined to be:
+
+*Does there exist a language which is the support of a **R**-rational series without being the support of a **Q**-rational series?*
+
+### 6. Rationals Of Picking Function
+
+Then we start by defining **Q**, **R**, ***Q***, and ***R***.
+
+### 7. Support Of Picking Function
+
+Then using the definition of ***Q*** and ***R***, we define the support of the picking function of an inferrable language.
