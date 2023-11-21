@@ -14,6 +14,8 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 4. The Law of Commutativity and Noncommutativity
 
+[The Law of Commutativity and Noncommutativity](https://github.com/ericung/InferrableLanguages/wiki/04.-The-Law-of-Commutativity-and-Noncommutativity)
+
 ### 5. Definition Of Support
 
 [Definition Of Support](https://github.com/ericung/InferrableLanguages/wiki/05.-Definition-Of-Support)
