@@ -8,6 +8,8 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 1. Applying The Fibonnaci Decider
 
+[Applying The Fibonacci Decider](https://github.com/ericung/InferrableLanguages/wiki/02.-Fibonacci-DOL-Decider-Left-Hand-Side)
+
 ### 2. Fibonacci DOL Decider Left Hand Side
 
 [Fibonacci D0L Decider Left Hand Side](https://github.com/ericung/InferrableLanguages/wiki/02.-Fibonacci-DOL-Decider-Left-Hand-Side)
