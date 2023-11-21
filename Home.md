@@ -12,6 +12,8 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 3. Fibonacci DOL Decider Right Hand Side
 
+[Fibonacci D0L Decider Right Hand Side](https://github.com/ericung/InferrableLanguages/wiki/03.-Fibonacci-DOL-Decider-Right-Hand-Side)
+
 ### 4. The Law of Commutativity and Noncommutativity
 
 [The Law of Commutativity and Noncommutativity](https://github.com/ericung/InferrableLanguages/wiki/04.-The-Law-of-Commutativity-and-Noncommutativity)
