@@ -16,6 +16,8 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 5. Definition Of Support
 
+[Definition Of Support](https://github.com/ericung/InferrableLanguages/wiki/05.-Definition-Of-Support)
+
 ### 6. Rationals Of Picking Function
 
 [Rationals Of Picking Function](https://github.com/ericung/InferrableLanguages/wiki/06.-Rationals-Of-Picking-Function)
