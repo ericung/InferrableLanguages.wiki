@@ -36,4 +36,4 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 ### 8. Condensed Law of Commutativity and Noncommutativity
 
-[Condensed Law of Commutativity and Noncommutativity]()
+[Condensed Law of Commutativity and Noncommutativity](https://github.com/ericung/InferrableLanguages/wiki/08.-Condensed-Law-of-Commutativity-and-Noncommutativity)
