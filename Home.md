@@ -37,3 +37,14 @@ Let's apply this idea with the monomial decider and picking function from the fo
 ### 8. Condensed Law of Commutativity and Noncommutativity
 
 [Condensed Law of Commutativity and Noncommutativity](https://github.com/ericung/InferrableLanguages/wiki/08.-Condensed-Law-of-Commutativity-and-Noncommutativity)
+
+### 9. Law of Multiplication
+
+[Law Of Multiplication](https://github.com/ericung/InferrableLanguages/wiki/09.-Law-of-Multiplication)
+
+-----
+
+### 99. References
+
+[References](https://github.com/ericung/InferrableLanguages/wiki/99.-References)
+
