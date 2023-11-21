@@ -19,3 +19,5 @@ Let's apply this idea with the monomial decider and picking function from the fo
 ### 6. Rationals Of Picking Function
 
 ### 7. Support Of Picking Function
+
+![Support Of Picking Function](https://github.com/ericung/InferrableLanguages/wiki/07.-Support-Of-Picking-Function)
