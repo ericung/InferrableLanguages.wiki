@@ -33,3 +33,7 @@ Let's apply this idea with the monomial decider and picking function from the fo
 ### 7. Support Of Picking Function
 
 [Support Of Picking Function](https://github.com/ericung/InferrableLanguages/wiki/07.-Support-Of-Picking-Function)
+
+### 8. Condensed Law of Commutativity and Noncommutativity
+
+[Condensed Law of Commutativity and Noncommutativity]()
