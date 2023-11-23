@@ -42,6 +42,28 @@ Let's apply this idea with the monomial decider and picking function from the fo
 
 [Law Of Multiplication](https://github.com/ericung/InferrableLanguages/wiki/09.-Law-of-Multiplication)
 
+### 10. Commutativity Of Multiplication
+
+### 11. Additive Identity
+
+### 12. Multiplicative Identity
+
+### 13. Additive Inverse
+
+### 14. Multiplicative Inverse
+
+### 15. Generalized Operations
+
+### 16. Generalized Communativity
+
+### 17. Associativity Of Addition
+
+### 18. Associativity Of Multiplication
+
+### 19. Distributivity
+
+### 20. Field
+
 -----
 
 ### 99. References
